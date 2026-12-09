@@ -40,6 +40,8 @@
             });
         })();
     </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6332276428011223"
+     crossorigin="anonymous"></script>
     
     @yield('styles')
 </head>
